@@ -29,6 +29,9 @@ Use this skill to help build a complete, usable product rather than only a worki
 - [ ] Forms explain required fields and validation. Show clear success and actionable error states; retain user input after recoverable failures.
 - [ ] Check loading, empty, error, success, disabled, offline, and permission-denied states wherever they can occur.
 - [ ] Content is specific and credible. Replace placeholders, fake reviews, copied branding, and unsupported claims with approved material.
+- [ ] Write for the audience's knowledge: prefer familiar words and concrete instructions; explain necessary technical terms where they first affect a user's choice. Keep terms users already know rather than making copy vague.
+- [ ] On decision or result screens, lead with the recommendation and a specific next action, then give the reason and supporting detail. Keep the action within what the available evidence supports.
+- [ ] When results are simulated, estimated, or inferred, say so beside the claim. Keep generated examples distinct from real customer feedback, and name a practical check with real people when one is needed.
 
 ### Visual system and interaction details
 
