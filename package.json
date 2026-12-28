@@ -1,12 +1,14 @@
 {
   "name": "vibecoder-kit",
   "version": "1.0.0",
-  "description": "A portable product-building skill with optional AI coding security checks.",
+  "description": "Portable product-building and game-worldbuilding skills with optional AI coding security checks.",
   "type": "module",
   "scripts": {
     "security:check": "node scripts/check-secrets.mjs",
     "security:setup": "git config core.hooksPath .githooks",
     "install:to": "node scripts/install-to.mjs",
+    "install:global": "node scripts/install-global.mjs",
+    "install:global:force": "node scripts/install-global.mjs --force",
     "test": "node scripts/test-security.mjs",
     "test:security": "node scripts/check-secrets.mjs"
   },
@@ -16,6 +18,9 @@
     "agent-skill",
     "product-quality",
     "web-development",
+    "game-development",
+    "game-worldbuilding",
+    "3d-graphics",
     "mobile-apps",
     "accessibility",
     "security",

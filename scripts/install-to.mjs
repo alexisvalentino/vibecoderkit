@@ -41,6 +41,21 @@ const filesToCopy = [
   ["skills/vibecoder-kit/SKILL.md"],
   ["skills/vibecoder-kit/SKILL.md", ".agents/skills/vibecoder-kit/SKILL.md"],
   ["skills/vibecoder-kit/SKILL.md", ".claude/skills/vibecoder-kit/SKILL.md"],
+  ["skills/game-worldbuilding/SKILL.md"],
+  ["skills/game-worldbuilding/SKILL.md", ".agents/skills/game-worldbuilding/SKILL.md"],
+  ["skills/game-worldbuilding/SKILL.md", ".claude/skills/game-worldbuilding/SKILL.md"],
+  ["skills/game-worldbuilding/world-and-assets.md"],
+  ["skills/game-worldbuilding/world-and-assets.md", ".agents/skills/game-worldbuilding/world-and-assets.md"],
+  ["skills/game-worldbuilding/world-and-assets.md", ".claude/skills/game-worldbuilding/world-and-assets.md"],
+  ["skills/game-worldbuilding/graphics-and-experience.md"],
+  ["skills/game-worldbuilding/graphics-and-experience.md", ".agents/skills/game-worldbuilding/graphics-and-experience.md"],
+  ["skills/game-worldbuilding/graphics-and-experience.md", ".claude/skills/game-worldbuilding/graphics-and-experience.md"],
+  ["skills/game-worldbuilding/gameplay-and-simulation.md"],
+  ["skills/game-worldbuilding/gameplay-and-simulation.md", ".agents/skills/game-worldbuilding/gameplay-and-simulation.md"],
+  ["skills/game-worldbuilding/gameplay-and-simulation.md", ".claude/skills/game-worldbuilding/gameplay-and-simulation.md"],
+  ["skills/game-worldbuilding/runtime-and-validation.md"],
+  ["skills/game-worldbuilding/runtime-and-validation.md", ".agents/skills/game-worldbuilding/runtime-and-validation.md"],
+  ["skills/game-worldbuilding/runtime-and-validation.md", ".claude/skills/game-worldbuilding/runtime-and-validation.md"],
 ];
 
 let copied = 0;

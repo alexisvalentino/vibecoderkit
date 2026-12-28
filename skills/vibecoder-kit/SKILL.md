@@ -15,6 +15,7 @@ Use this skill to help build a complete, usable product rather than only a worki
 4. Treat accessibility, privacy, and security as part of the design. Check keyboard and touch use, focus, contrast, image alternatives, safe data handling, and server-side authorization as relevant.
 5. Use the relevant checks below for broad reviews and release work. Select checks that fit; do not add every feature or architecture pattern by default.
 6. Verify the changed path with the project's existing tools. For visual work, inspect the rendered interface at representative shipping sizes and states; source review alone cannot verify the result. Report what you checked, what could not be checked, and any unresolved risks.
+7. For playable game worlds, levels, or real-time simulations, also use the companion [game-worldbuilding skill](../game-worldbuilding/SKILL.md). Select only relevant techniques; keep this skill's product, interface, accessibility, privacy, and security guidance for the parts it covers.
 
 ## Product and interaction design
 
